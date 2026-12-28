@@ -1,7 +1,12 @@
 # International Immigration to Canada from 1980 to 2013
 
 ## Description
-The dataset contains annual data on the flows of international immigrants as recorded by the countries of destination. The data presents both inflows and outflows according to the place of birth, citizenship, or place of previous/next residence for both foreigners and nationals. The current version presents data pertaining to 45 countries.
+This project explores annual immigration flows to Canada from 1980 through 2013, using the citizenship and regional classifications in the source workbook. The repository contains the Canada subset of a broader international migration dataset; the links below lead to separate branches with analysis and visualization walkthroughs.
+
+## Dataset
+Download the [Regions by Citizenship workbook](./Regions%20by%20Citizenship.xlsx). It reports Canada as the reporting country and Citizenship as the criterion, with annual immigrant counts from 1980 through 2013 for citizens and foreigners by regional category.
+
+Source citation supplied in the workbook: United Nations, Department of Economic and Social Affairs, Population Division (2015). *International Migration Flows to and from Selected Countries: The 2015 Revision.* United Nations database, POP/DB/MIG/Flow/Rev.2015.
 
 ## Table of Contents
  1. [Exploring Dataset](https://github.com/MAHMOUD2ABDALLAH/Immigration-to-Canada-from-1980-to-2013/tree/Exp-dataset)
